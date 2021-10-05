@@ -1,5 +1,5 @@
 # Python 3.7
-Python 3.7 is required to build this project. Your distribution may provide such package. In other case you will need to compile and install this version of Python by yourself. You can find Python 3.7 [here](https://www.python.org/downloads/release/python-3712/).
+Python 3.7 is required to build this project. Your distribution may provide such package. In other case you will need to compile and install this version of Python by yourself.
 
 # Package managers
 ## Debian
