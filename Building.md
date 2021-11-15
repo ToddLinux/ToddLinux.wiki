@@ -8,6 +8,6 @@
 
 4. [[add build user|Add-build-user]]
 
-5. execute `sign_lfs.py`
+5. execute `sudo python3 main.py /path/to/lfs --sign`
 
-6. execute `host/setup.py`
+6. execute `sudo python3 main.py /path/to/lfs`
