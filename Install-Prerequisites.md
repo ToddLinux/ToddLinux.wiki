@@ -3,8 +3,9 @@
 Python 3.7 is required to build this project. Your distribution may provide such package. In other case you will need to compile and install this version of Python by yourself. Try [this](https://tecadmin.net/install-python-3-7-on-ubuntu-linuxmint/), good luck.
 
 ## Python modules
+You will need python modules
 ```
-pip install black isort pre-commit codespell mypy
+pip install black isort pre-commit codespell mypy types-requests
 ```
 
 ## Poetry
