@@ -14,10 +14,11 @@ pip install black isort pre-commit codespell mypy types-requests
 # Package managers
 ## Debian
 ```
-sudo apt install -y bash binutils bison bzip2 coreutils diffutils findutils gawk gcc g++ grep gzip m4 make patch perl sed tar texinfo xz-utils zlib1g-dev flex libssl-dev xorriso
+sudo apt install -y bash binutils bison bzip2 coreutils diffutils findutils gawk gcc g++ grep gzip m4 make patch perl sed tar texinfo xz-utils zlib1g-dev flex libssl-dev mkisofs
 ```
 
 ## Red Hat
 ```
-sudo dnf install -y bash binutils bison bzip2 coreutils diffutils findutils gawk gcc g++ grep gzip m4 make patch perl sed tar texinfo xz zlib-devel flex openssl-devel xorriso
+sudo dnf install -y bash binutils bison bzip2 coreutils diffutils findutils gawk gcc g++ grep gzip m4 make patch perl sed tar texinfo xz zlib-devel flex openssl-devel
 ```
+`mkisofs` missing.
